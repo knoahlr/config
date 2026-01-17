@@ -1,15 +1,28 @@
+-- ~/.config/nvim/lua/plugins/markdown.lua
 return {
   {
     "MeanderingProgrammer/markdown.nvim",
-    name = "render-markdown",                 -- lets you require("render-markdown")
-    ft = { "markdown" },                      -- load only for .md files
+    name = "render-markdown", -- require("render-markdown")
+    ft = { "markdown" },
     dependencies = {
       "nvim-treesitter/nvim-treesitter",
-      "nvim-tree/nvim-web-devicons",         -- optional
+      "nvim-tree/nvim-web-devicons", -- optional
     },
     opts = {
-      -- put any options you want here, or leave empty
+      heading = { icons = { "▌", "▌", "▌", "▌", "▌", "▌" } },
+      bullet = { icons = { "•", "◦", "▪" } },
+      checkbox = { enabled = true },
+      code = { sign = false },
+    },
+    keys = {
+      {
+        "<leader>mr",
+        function()
+          require("render-markdown").toggle()
+        end,
+        desc = "Toggle Markdown render",
+        ft = "markdown",
+      },
     },
   },
 }
-

@@ -1,4 +1,7 @@
 
+vim.g.maplocalleader = " "
+vim.g.mapleader = " "
+
 -- Bootstrap lazy.nvim
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not vim.loop.fs_stat(lazypath) then
@@ -29,3 +32,5 @@ require('nvim-treesitter.configs').setup{
 -- editing settings
 vim.opt.number = true
 vim.opt.relativenumber = true    -- optional
+
+require("core")
