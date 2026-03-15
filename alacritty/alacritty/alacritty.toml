@@ -1,0 +1,12 @@
+[general]
+
+import = [
+  #"~/.config/alacritty/base16-dark.toml",
+  #"~/.config/alacritty/keybindings.toml",
+
+  "~/.config/alacritty/themes/tango_dark.toml",
+  "/.config/alacritty/fonts.toml",
+]
+
+[window]
+opacity = 0.85

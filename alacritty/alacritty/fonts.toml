@@ -1,0 +1,12 @@
+
+[font]
+normal = { family = "Iosevka Term", style = "Bold`" }
+bold = { family = "Iosevka Term", style = "Bold" }
+italic = { family = "Iosevka Term", style = "Bold Italic" }
+bold_italic = { family = "Iosevka Term", style = "Bold Italic" }
+size = 12.0
+
+# Optional: If you want specific font smoothing
+#hinting = "Full"
+#use_thin_strokes = true
+
