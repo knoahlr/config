@@ -23,17 +23,4 @@ require("lazy").setup({
 	},
 })
 
--- .md settings
-vim.opt.conceallevel = 2         -- prettify emphasis links, etc.
-vim.opt.concealcursor = "nc"     -- conceal in normal/command modes
-
-require('nvim-treesitter.configs').setup{
-  ensure_installed = { 'markdown', 'markdown_inline' },
-  highlight = { enable = true },
-}
-
--- editing settings
-vim.opt.number = true
-vim.opt.relativenumber = true    -- optional
-
 require("core")

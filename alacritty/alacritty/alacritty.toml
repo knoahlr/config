@@ -5,7 +5,7 @@ import = [
   #"~/.config/alacritty/keybindings.toml",
 
   "~/.config/alacritty/themes/tango_dark.toml",
-  "/.config/alacritty/fonts.toml",
+  "~/.config/alacritty/fonts.toml",
 ]
 
 [window]
